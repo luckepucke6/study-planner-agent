@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420">
+  <style>
+    .box { fill: #f7f7f8; stroke: #444; stroke-width: 2; rx: 14; ry: 14; }
+    .title { font: bold 20px Arial, sans-serif; fill: #111; }
+    .text { font: 16px Arial, sans-serif; fill: #222; }
+    .small { font: 14px Arial, sans-serif; fill: #444; }
+    .arrow { stroke: #444; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#444"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="30" y="140" width="170" height="110"/>
+  <text class="title" x="85" y="180">Användare</text>
+  <text class="text" x="55" y="210">Skriver en fråga</text>
+
+  <rect class="box" x="245" y="120" width="220" height="150"/>
+  <text class="title" x="300" y="160">Ollama-agent</text>
+  <text class="text" x="275" y="190">LangChain create_agent</text>
+  <text class="text" x="285" y="215">verktygsfiltrering</text>
+  <text class="text" x="270" y="240">system prompt + CLI</text>
+
+  <rect class="box" x="515" y="60" width="220" height="110"/>
+  <text class="title" x="545" y="100">Middleware</text>
+  <text class="text" x="540" y="130">@wrap_tool_call</text>
+  <text class="small" x="535" y="152">bearbetar tool-output</text>
+
+  <rect class="box" x="515" y="215" width="220" height="120"/>
+  <text class="title" x="535" y="255">Filtrerade tools</text>
+  <text class="text" x="550" y="285">create_task</text>
+  <text class="text" x="550" y="308">list_tasks</text>
+  <text class="text" x="550" y="331">mark_task_done</text>
+
+  <rect class="box" x="790" y="120" width="220" height="150"/>
+  <text class="title" x="810" y="160">MCP-server</text>
+  <text class="text" x="820" y="190">FastMCP över HTTP</text>
+  <text class="text" x="815" y="215">8 tools totalt</text>
+  <text class="text" x="813" y="240">SQLite-baserad logik</text>
+
+  <rect class="box" x="835" y="305" width="130" height="70"/>
+  <text class="title" x="865" y="345">SQLite</text>
+
+  <path class="arrow" d="M 200 195 L 245 195"/>
+  <path class="arrow" d="M 465 160 L 515 115"/>
+  <path class="arrow" d="M 465 215 L 515 260"/>
+  <path class="arrow" d="M 735 115 L 790 180"/>
+  <path class="arrow" d="M 735 275 L 790 210"/>
+  <path class="arrow" d="M 900 270 L 900 305"/>
+  <path class="arrow" d="M 790 210 L 735 210"/>
+  <path class="arrow" d="M 515 115 L 465 170"/>
+  <path class="arrow" d="M 515 260 L 465 225"/>
+
+  <text class="small" x="430" y="90">tool-resultat tillbaka</text>
+  <text class="small" x="725" y="90">HTTP /mcp</text>
+</svg>
